@@ -1,0 +1,1 @@
+Welcome to the Mixery wiki! This is the official wiki about Mixery, which contains some useful information, especially when you use Mixery for first time.
