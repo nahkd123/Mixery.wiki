@@ -1,9 +1,9 @@
 One of the important thing when you look at the DAW is the layout. The image below shows the Mixery screen when you open for the first time:
 
-![Layout image](/images/basic_layout_0.png)
+[[/images/basic_layout_0.png]]
 
 # The topbar (or context menu bar)
-![Topbar](/images/basic_layout_topbar.png)
+[[/images/basic_layout_topbar.png]]
 
 This bar is located at the top of your screen. It has 3 menus:
 - File: Open, Import and Export
@@ -11,7 +11,7 @@ This bar is located at the top of your screen. It has 3 menus:
 - Help: Contains documentations and other stuffs
 
 # Explorer pane
-![Explorer Pane](/images/basic_layout_explorer.png)
+[[/images/basic_layout_explorer.png]]
 
 The explorer pane is located at the left side of your screen. This is where all plugins and presets, as well as samples stored. Clicking the bundle name will expand it.
 
