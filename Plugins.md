@@ -18,7 +18,7 @@ Plugins are basically ES6 modules, with exported functions like ``onLoad()``, or
 index.ts is the main file that contains plugin informations, as well as functions
 
 ### ``plugin`` object
-``plugin`` object contains basic information about plugin, such as the name, list of authors, targeted version and more. This object is required to load plugin, otherwise it will be marked as invaild.
+``plugin`` object contains basic information about plugin, such as the name, list of authors, targeted version and more. This object is required to load plugin, otherwise it will be marked as invaild. See [``interface PluginInfo``](#interface-plugininfo)
 
 ```ts
 export let plugin: PluginInfo = {
@@ -67,5 +67,6 @@ abstract class Plugin {
 
     load();
     unload();
+    registerComponent(comp: AppComponent);
 }
 ```
