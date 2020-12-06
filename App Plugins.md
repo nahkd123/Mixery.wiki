@@ -1,6 +1,6 @@
 > This feature is documented, but yet not implemented.
 
-Plugins are basically ES6 modules, with exported functions like ``onLoad()``, or objects like ``pluginInfo`` and can be loaded by Mixery.
+App plugins are basically ES6 modules, with exported functions like ``onLoad()``, or objects like ``pluginInfo`` and can be loaded by Mixery. These app plugins are totally different than generators and effects plugins.
 
 # Creating plugin
 ## Prepare
